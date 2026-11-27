@@ -2,8 +2,7 @@
 
 **École :** EMSI – École Marocaine des Sciences de l'Ingénieur
 **Module :** Administration Unix – 4IIR
-**Encadrante :** Mme. Berraho Sanae
-**Réalisé par :** *[Nom Prénom]*
+**Réalisé par :** *Jamoud El Houcine
 **Année universitaire :** 2026/2027
 **Environnement :** Red Hat Enterprise Linux 9
 
