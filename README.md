@@ -1,19 +1,29 @@
-# Module Administration Unix
+# Module Administration Unix – 4IIR
 
-Travaux pratiques du module **Administration Unix** (Red Hat Enterprise Linux 9, VMware Workstation).
+**École :** EMSI – École Marocaine des Sciences de l'Ingénieur
+**Réalisé par :** Jamoud El Houcine
+**Année universitaire :** 2026/2027
+**Environnement :** Red Hat Enterprise Linux 9
 
-**Étudiant :** Elhoucine JAMOUD – 4IIRG91
+Ce dépôt rassemble les comptes rendus des travaux pratiques du module Administration Unix.
 
-## Liste des TP
+## Travaux pratiques
 
-| TP | Sujet | Contenu |
-| :--- | :--- | :--- |
-| [TP2](./TP2-4IIRG91%20JAMOUD%20Elhoucine/TP2-GRUB2) | Configuration de GRUB2 | Fichiers de configuration (`configs/`), captures d'écran |
-| [TP3](./TP3-Systemd) | Cibles et services avec systemd | `systemctl`, `journalctl`, `systemd-analyze`, service personnalisé |
-| [TP4](./TP4-Gestion-Paquetages) | Gestion des paquetages sous RHEL 9 | Gestion avec `rpm` (Atelier 1), interrogation, installation et vérification |
+| TP | Sujet | Compte rendu | Statut |
+|----|-------|--------------|--------|
+| TP2 | Configuration du boot loader GRUB2 | [TP2-GRUB2](TP2-GRUB2/README.md) | ✅ Terminé |
+| TP4 | Gestion des paquetages (`rpm`, `dnf`, dépôt local) | [TP4-Gestion-Paquetages](TP4-Gestion-Paquetages/README.md) | ✅ Terminé |
+| TP5 | Configuration réseau (`ip`, `nmcli`, `nmtui`) | [TP5-Configuration-Reseau](TP5-Configuration-Reseau/README.md) | 🚧 En cours |
 
-## Organisation de chaque TP
+## Structure du dépôt
 
-* `README.md` : compte rendu (commandes, résultats, captures)
-* `configs/` : fichiers de configuration et scripts utilisés
-* `screenshots/` : captures d'écran de chaque étape
+```
+Module-ADMINISTRATION-UNIX-/
+├── README.md
+├── TP2-GRUB2/
+├── TP4-Gestion-Paquetages/
+│   ├── atelier1/
+│   ├── atelier2/
+│   └── atelier3/
+└── TP5-Configuration-Reseau/
+```
