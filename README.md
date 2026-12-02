@@ -13,7 +13,7 @@ Ce dépôt rassemble les comptes rendus des travaux pratiques du module Administ
 |----|-------|--------------|--------|
 | TP2 | Configuration du boot loader GRUB2 | [TP2-GRUB2](TP2-GRUB2/README.md) | ✅ Terminé |
 | TP4 | Gestion des paquetages (`rpm`, `dnf`, dépôt local) | [TP4-Gestion-Paquetages](TP4-Gestion-Paquetages/README.md) | ✅ Terminé |
-| TP5 | Configuration réseau (`ip`, `nmcli`, `nmtui`) | [TP5-Configuration-Reseau](TP5-Configuration-Reseau/README.md) | 🚧 En cours |
+| TP5 | Configuration réseau (`ip`, `nmcli`, `nmtui`) | [TP5-Configuration-Reseau](TP5-Configuration-Reseau/README.md) | ✅ Terminé  |
 
 ## Structure du dépôt
 
