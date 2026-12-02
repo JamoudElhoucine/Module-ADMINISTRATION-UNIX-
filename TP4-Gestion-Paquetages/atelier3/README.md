@@ -8,7 +8,6 @@
 |---|---|
 | **École** | EMSI – École Marocaine des Sciences de l'Ingénieur |
 | **Module** | Administration Unix – 4IIR |
-| **Encadrante** | Mme. Berraho Sanae |
 | **Réalisé par** | Jamoud El Houcine |
 | **Année universitaire** | 2026/2027 |
 | **Environnement** | Red Hat Enterprise Linux 9 (x86_64), poste de TP, session de l'utilisateur `badr` (droits `sudo`) |
