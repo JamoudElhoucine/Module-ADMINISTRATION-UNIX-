@@ -8,7 +8,6 @@
 |---|---|
 | **École** | EMSI – École Marocaine des Sciences de l'Ingénieur |
 | **Module** | Administration Unix – 4IIR |
-| **Encadrante** | Mme. Berraho Sanae |
 | **Réalisé par** | Jamoud El Houcine |
 | **Année universitaire** | 2026/2027 |
 | **Date de réalisation** | 01/11/2026 |
