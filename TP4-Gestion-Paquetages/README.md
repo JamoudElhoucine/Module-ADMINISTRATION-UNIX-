@@ -2,7 +2,7 @@
 
 **École :** EMSI – École Marocaine des Sciences de l'Ingénieur
 **Module :** Administration Unix – 4IIR
-**Réalisé par :** *Jamoud El Houcine
+**Réalisé par :** Jamoud El Houcine
 **Année universitaire :** 2026/2027
 **Environnement :** Red Hat Enterprise Linux 9
 
@@ -16,17 +16,14 @@ Maîtriser la gestion des paquetages sous Linux (`rpm`, `dnf`/`yum`, dépôts lo
 |---------|-------|--------|
 | [Atelier 1](atelier1/README.md) | Gestion de paquetages avec `rpm` | ✅ Terminé |
 | [Atelier 2](atelier2/README.md) | Installation et gestion avec `yum`/`dnf` | 🚧 À venir |
-| Atelier 3 | Création d'un dépôt de logiciels local (Apache, createrepo) | 🚧 À venir |
+| [Atelier 3](atelier3/README.md) | Création d'un dépôt de logiciels local (Apache, createrepo) | 🚧 À venir |
 
 ## Structure du dépôt
 
 ```
 TP4-Gestion-Paquetages/
 ├── README.md
-├── atelier1/
-│   ├── README.md          ← compte rendu
-│   ├── commandes.sh       ← mémo des commandes
-│   └── screenshots/
-└── atelier2/
-    └── README.md
+├── atelier1/   (README.md, commandes.sh, screenshots/)
+├── atelier2/   (README.md, commandes.sh, screenshots/)
+└── atelier3/   (README.md, commandes.sh, screenshots/)
 ```
