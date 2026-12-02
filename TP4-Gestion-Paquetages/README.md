@@ -15,8 +15,8 @@ Maîtriser la gestion des paquetages sous Linux (`rpm`, `dnf`/`yum`, dépôts lo
 | Atelier | Sujet | Statut |
 |---------|-------|--------|
 | [Atelier 1](atelier1/README.md) | Gestion de paquetages avec `rpm` | ✅ Terminé |
-| [Atelier 2](atelier2/README.md) | Installation et gestion avec `yum`/`dnf` | 🚧 À venir |
-| [Atelier 3](atelier3/README.md) | Création d'un dépôt de logiciels local (Apache, createrepo) | 🚧 À venir |
+| [Atelier 2](atelier2/README.md) | Installation et gestion avec `yum`/`dnf` | ✅ Terminé  |
+| [Atelier 3](atelier3/README.md) | Création d'un dépôt de logiciels local (Apache, createrepo) | ✅ Terminé  |
 
 ## Structure du dépôt
 
